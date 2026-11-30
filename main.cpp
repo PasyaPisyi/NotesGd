@@ -205,7 +205,7 @@
 
     class $modify(NeonNotesPlayLayer, PlayLayer) {
         bool init(GJGameLevel* level, bool useReplay, bool dontCreateObjects) {
-            if (!PlayLayer::init(level, dontCreateObjects)) return false;
+if (!PlayLayer::init(level, dontCreateObjects)) return false;
 
             auto win = CCDirector::sharedDirector()->getWinSize();
             auto menu = CCMenu::create();
