@@ -1,11 +1,13 @@
+
 {
-    "geode": "6.0.0"
-    "gd": {
-        "android": "2.2091"
-    },
-    "id": "pasyapisyi.neon-notes",
-    "name": "Neon Notes",
-    "version": "v0.1.0",
-    "developer": "PasyaPisyi",
-    "description": "A modern purple and black notes panel available while playing levels."
+  "geode": "6.0.0",
+  "gd": {
+    "android": "2.2091"
+  },
+  "id": "pasyapisyi.neon-notes",
+  "name": "Neon Notes",
+  "version": "v0.1.0",
+  "developer": "PasyaPisyi",
+  "description": "A modern purple and black notes panel available while playing levels."
 }
+
